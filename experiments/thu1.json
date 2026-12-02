@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh synthetic vào 30 ảnh thật; giả thuyết đa dạng bối cảnh mô phỏng tăng AP50 thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

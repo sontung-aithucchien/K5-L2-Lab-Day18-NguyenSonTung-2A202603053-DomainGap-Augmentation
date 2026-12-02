@@ -1,0 +1,14 @@
+{
+  "note": "Thử mosaic 0.5 cùng 170 ảnh synthetic; giả thuyết ghép cảnh giúp nhận vật nhỏ, nhưng đổi hai yếu tố.",
+  "real": 1,
+  "synth": {
+    "count": 170
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
